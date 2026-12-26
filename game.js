@@ -28,8 +28,8 @@ beast_L2_W_1_cute,beast_cute,512,512,png,sub:water,placeholder,萌宠形态
 beast_L2_W_1_mighty,beast_mighty,1920,1080,png,remote,placeholder,威猛全屏立绘
 beast_L2_W_2_m_cute,beast_cute,508,512,png,main,final,鲛人/美人鱼形态（男版）
 beast_L2_W_2_f_cute,beast_cute,512,407,png,main,final,鲛人/美人鱼形态（女版）
-beast_L2_W_2_m_mighty,beast_mighty,508,512,png,main,final,鲛人狂暴形态（男版）
-beast_L2_W_2_f_mighty,beast_mighty,512,407,png,main,final,鲛人狂暴形态（女版）
+beast_L2_W_2_m_mighty,beast_mighty,512,472,png,main,final,鲛人狂暴形态（男版）
+beast_L2_W_2_f_mighty,beast_mighty,512,406,png,main,final,鲛人狂暴形态（女版）
 beast_L2_W_3_cute,beast_cute,512,512,png,sub:water,placeholder,萌宠形态
 beast_L2_W_3_mighty,beast_mighty,1920,1080,png,remote,placeholder,威猛全屏立绘
 beast_L3_W_1_cute,beast_cute,512,512,png,sub:water,placeholder,萌宠形态
